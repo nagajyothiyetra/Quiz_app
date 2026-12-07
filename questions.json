@@ -1,0 +1,12 @@
+[
+  {"q": "Which keyword declares a block-scoped variable that can be reassigned?", "options": ["var", "let", "const", "define"], "answer": 1},
+  {"q": "What does typeof null return?", "options": ["\"null\"", "\"undefined\"", "\"object\"", "\"number\""], "answer": 2},
+  {"q": "Which method adds an element to the end of an array?", "options": ["push()", "pop()", "shift()", "unshift()"], "answer": 0},
+  {"q": "What is the result of '5' + 3?", "options": ["8", "53", "NaN", "Error"], "answer": 1},
+  {"q": "Which operator checks both value and type?", "options": ["==", "=", "===", "!="], "answer": 2},
+  {"q": "What does JSON.parse() do?", "options": ["Object to string", "String to object", "Array to string", "Deletes JSON"], "answer": 1},
+  {"q": "Which method creates a new array from calling a function on every element?", "options": ["forEach()", "map()", "reduce()", "find()"], "answer": 1},
+  {"q": "What does a Promise represent?", "options": ["A synchronous value", "A future result of an async operation", "A loop", "A class"], "answer": 1},
+  {"q": "Which keyword pauses execution inside an async function until a Promise settles?", "options": ["yield", "pause", "await", "stop"], "answer": 2},
+  {"q": "What does Array.isArray([]) return?", "options": ["false", "true", "undefined", "null"], "answer": 1}
+]
